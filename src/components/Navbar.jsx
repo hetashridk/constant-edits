@@ -17,9 +17,11 @@ const Navbar = () => {
                 <a href="#contact" className="hover:text-primary transition-colors">Contact</a>
             </div>
 
-            <button className="bg-primary hover:bg-opacity-90 text-white px-5 py-2 rounded-full text-sm font-semibold transition-all">
-                Let's Do It
-            </button>
+            <a href="#contact">
+                <button className="bg-primary hover:bg-opacity-90 text-white px-5 py-2 rounded-full text-sm font-semibold transition-all">
+                    Let's Do It
+                </button>
+            </a>
         </nav>
     );
 };

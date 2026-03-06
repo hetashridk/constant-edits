@@ -7,8 +7,12 @@ import Services from './components/Services';
 import Portfolio from './components/Portfolio';
 import Testimonials from './components/Testimonials';
 import HowItWorks from './components/HowItWorks';
+import About from './components/About';
+import Contact from './components/Contact';
 
 function App() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <div className="bg-dark min-h-screen text-white">
       <Navbar />
@@ -20,6 +24,8 @@ function App() {
         <Portfolio />
         <Testimonials />
         <HowItWorks />
+        <About />
+        <Contact />
 
         {/* Contact CTA Section */}
         <section className="py-24 px-6 md:px-12 text-center bg-gradient-to-b from-dark to-primary/10">
@@ -28,9 +34,11 @@ function App() {
             <p className="text-xl text-gray-400 mb-10">
               Let Constant Edits handle the work while you focus on creating.
             </p>
-            <button className="px-10 py-5 bg-primary rounded-2xl font-bold text-xl hover:scale-105 transition-transform shadow-[0_0_30px_rgba(168,85,247,0.5)]">
-              Let's Do It
-            </button>
+            <a href="#contact">
+              <button className="px-10 py-5 bg-primary rounded-2xl font-bold text-xl hover:scale-105 transition-transform shadow-[0_0_30px_rgba(168,85,247,0.5)]">
+                Let's Do It
+              </button>
+            </a>
           </div>
         </section>
       </main>
@@ -78,7 +86,7 @@ function App() {
         </div>
 
         <div className="max-w-7xl mx-auto border-t border-white/5 mt-20 pt-10 flex flex-col sm:row justify-between items-center gap-4 text-xs text-gray-500">
-          <p>© 2024 Constant Edits. All rights reserved.</p>
+          <p>© {currentYear} Constant Edits. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white">Privacy Policy</a>
             <a href="#" className="hover:text-white">Terms of Service</a>

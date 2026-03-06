@@ -27,12 +27,16 @@ const Hero = () => {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <button className="w-full sm:w-auto px-8 py-4 bg-primary rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-[0_0_20px_rgba(168,85,247,0.4)]">
-                        Let's Do It
-                    </button>
-                    <button className="w-full sm:w-auto px-8 py-4 glass-morphism rounded-xl font-bold text-lg hover:bg-white/5 transition-colors">
-                        View Portfolio
-                    </button>
+                    <a href="#contact" className="w-full sm:w-auto">
+                        <button className="w-full px-8 py-4 bg-primary rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-[0_0_20px_rgba(168,85,247,0.4)]">
+                            Let's Do It
+                        </button>
+                    </a>
+                    <a href="#portfolio" className="w-full sm:w-auto">
+                        <button className="w-full px-8 py-4 glass-morphism rounded-xl font-bold text-lg hover:bg-white/5 transition-colors">
+                            View Portfolio
+                        </button>
+                    </a>
                 </div>
             </motion.div>
 
