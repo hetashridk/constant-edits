@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const TrustedBy = () => {
     const clients = [
-        { name: "GROW", subtitle: "Digital Growth Agency" },
+        { name: "GROWW", subtitle: "Digital Growth Agency" },
         { name: "FYER", subtitle: "Innovation Media" },
     ];
 

@@ -36,7 +36,7 @@ const Portfolio = () => {
         },
         {
             id: 3,
-            name: "Niotish Banka",
+            name: "Nitish Banka",
             title: "Finance Strategist",
             description: "Making complex financial concepts simple and viral.",
             videos: [
@@ -118,29 +118,26 @@ const Portfolio = () => {
                             <h2 className="text-5xl md:text-7xl font-bold mb-8 tracking-tighter leading-none">
                                 The <span className="text-gradient">Portfolio.</span>
                             </h2>
-                            
+
                             <div className="space-y-4 mt-12">
                                 {clients.map((client) => (
                                     <button
                                         key={client.id}
                                         onClick={() => setActiveClient(client)}
-                                        className={`group flex items-start gap-4 text-left w-full transition-all duration-500 py-4 px-6 rounded-2xl ${
-                                            activeClient.id === client.id 
-                                            ? "bg-white/5 border border-white/10" 
-                                            : "hover:bg-white/2 border border-transparent"
-                                        }`}
+                                        className={`group flex items-start gap-4 text-left w-full transition-all duration-500 py-4 px-6 rounded-2xl ${activeClient.id === client.id
+                                                ? "bg-white/5 border border-white/10"
+                                                : "hover:bg-white/2 border border-transparent"
+                                            }`}
                                     >
-                                        <div className={`mt-1.5 w-1.5 h-1.5 rounded-full transition-all duration-500 ${
-                                            activeClient.id === client.id ? "bg-primary scale-150" : "bg-white/20"
-                                        }`} />
+                                        <div className={`mt-1.5 w-1.5 h-1.5 rounded-full transition-all duration-500 ${activeClient.id === client.id ? "bg-primary scale-150" : "bg-white/20"
+                                            }`} />
                                         <div>
-                                            <h3 className={`text-xl font-bold transition-all duration-500 leading-none mb-2 ${
-                                                activeClient.id === client.id ? "text-white" : "text-white/30 group-hover:text-white/60"
-                                            }`}>
+                                            <h3 className={`text-xl font-bold transition-all duration-500 leading-none mb-2 ${activeClient.id === client.id ? "text-white" : "text-white/30 group-hover:text-white/60"
+                                                }`}>
                                                 {client.name}
                                             </h3>
                                             {activeClient.id === client.id && (
-                                                <motion.p 
+                                                <motion.p
                                                     initial={{ opacity: 0, y: 5 }}
                                                     animate={{ opacity: 1, y: 0 }}
                                                     className="text-white/50 text-sm leading-relaxed"
@@ -179,7 +176,7 @@ const Portfolio = () => {
                                             if (idx === 0) {
                                                 // Large Featured Card
                                                 return (
-                                                    <motion.div 
+                                                    <motion.div
                                                         key={video.id}
                                                         layout
                                                         whileHover={{ scale: 0.98 }}
@@ -222,7 +219,7 @@ const Portfolio = () => {
                         </div>
 
                         {/* CTA - integrated more naturally */}
-                        <motion.div 
+                        <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             className="mt-20 pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8"
