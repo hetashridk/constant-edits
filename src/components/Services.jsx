@@ -16,7 +16,7 @@ const Services = () => {
         <section id="services" className="py-24 px-6 md:px-12 max-w-7xl mx-auto">
             <div className="text-center mb-16">
                 <h2 className="text-3xl md:text-5xl font-bold mb-6 text-gradient">Our Services</h2>
-                <p className="text-gray-400 max-w-2xl mx-auto italic">
+                <p className="text-gray-500 max-w-2xl mx-auto italic">
                     Whatever your content style, we have a specialist editor ready.
                 </p>
             </div>
@@ -26,21 +26,21 @@ const Services = () => {
                     <motion.div
                         key={idx}
                         whileHover={{ scale: 1.02 }}
-                        className="p-8 glass-morphism rounded-3xl relative overflow-hidden group border border-white/5 hover:border-primary/50 transition-all"
+                        className="p-8 glass-morphism rounded-3xl relative overflow-hidden group border border-primary/5 hover:border-primary/20 bg-surface transition-all shadow-sm hover:shadow-md"
                     >
                         <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-100 group-hover:scale-125 transition-all text-primary">
                             {item.icon}
                         </div>
 
                         <h3 className="text-xl font-bold mb-3 pr-8">{item.title}</h3>
-                        <p className="text-gray-400 text-sm mb-6 leading-relaxed">
+                        <p className="text-gray-600 text-sm mb-6 leading-relaxed">
                             {item.desc}
                         </p>
 
                         <div className="flex items-end justify-between mt-auto">
                             <div>
-                                <span className="text-xs text-gray-500 block uppercase mb-1">Starting from</span>
-                                <span className="text-2xl font-extrabold text-white">{item.price}</span>
+                                <span className="text-[10px] text-gray-500 block uppercase mb-1">Starting from</span>
+                                <span className="text-2xl font-extrabold text-primary">{item.price}</span>
                             </div>
                             <button className="text-primary text-sm font-bold flex items-center gap-1 group/btn hover:underline transition-all">
                                 Learn More
@@ -54,8 +54,8 @@ const Services = () => {
             </div>
 
             <div className="mt-16 text-center">
-                <div className="inline-block p-1 glass-morphism rounded-2xl">
-                    <button className="px-8 py-3 bg-white text-black rounded-xl font-bold text-sm hover:bg-primary hover:text-white transition-all">
+                <div className="inline-block p-1 glass-morphism rounded-2xl bg-surface">
+                    <button className="px-8 py-3 bg-primary text-white rounded-xl font-bold text-sm hover:bg-primary-90 transition-all shadow-lg shadow-primary/20">
                         See Full Services
                     </button>
                 </div>

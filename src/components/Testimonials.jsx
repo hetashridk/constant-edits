@@ -22,11 +22,11 @@ const Testimonials = () => {
     ];
 
     return (
-        <section className="py-24 px-6 md:px-12 bg-surface/20">
+        <section className="py-24 px-6 md:px-12 bg-surface-dark">
             <div className="max-w-7xl mx-auto">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold mb-4">What Our Clients Say</h2>
-                    <p className="text-gray-400">Join 200+ creators growing with better editing.</p>
+                    <p className="text-gray-600">Join 200+ creators growing with better editing.</p>
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-8">
@@ -39,8 +39,8 @@ const Testimonials = () => {
                             transition={{ delay: idx * 0.1 }}
                             className="p-10 glass-morphism rounded-[2.5rem] relative"
                         >
-                            <Quote className="absolute top-8 right-8 text-primary opacity-20 w-12 h-12" />
-                            <p className="text-xl leading-relaxed mb-10 italic text-white/90">
+                            <Quote className="absolute top-8 right-8 text-primary opacity-10 w-12 h-12" />
+                            <p className="text-xl leading-relaxed mb-10 italic text-primary/80">
                                 "{review.text}"
                             </p>
                             <div className="flex items-center gap-4">
@@ -55,7 +55,7 @@ const Testimonials = () => {
                 </div>
 
                 <div className="mt-16 text-center">
-                    <p className="text-gray-500 text-sm">
+                    <p className="text-gray-600 text-sm">
                         More testimonials coming from creators and brands we have worked with.
                     </p>
                 </div>

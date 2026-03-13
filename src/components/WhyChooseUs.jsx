@@ -22,7 +22,7 @@ const WhyChooseUs = () => {
     ];
 
     return (
-        <section className="py-24 px-6 md:px-12 bg-surface/30">
+        <section className="py-24 px-6 md:px-12 bg-surface-dark">
             <div className="max-w-7xl mx-auto">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold mb-4">Why Choose Us?</h2>
@@ -37,13 +37,13 @@ const WhyChooseUs = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: idx * 0.2 }}
-                            className="p-10 glass-morphism rounded-3xl group hover:border-primary/30 transition-all"
+                            className="p-10 glass-morphism rounded-3xl bg-surface group hover:border-primary/30 transition-all"
                         >
-                            <div className="w-16 h-16 bg-white/5 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform text-primary">
+                            <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform text-primary">
                                 {feature.icon}
                             </div>
                             <h3 className="text-2xl font-bold mb-4">{feature.title}</h3>
-                            <p className="text-gray-400 leading-relaxed">
+                            <p className="text-gray-600 leading-relaxed">
                                 {feature.description}
                             </p>
                         </motion.div>
